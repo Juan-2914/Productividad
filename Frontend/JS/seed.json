@@ -1,0 +1,3181 @@
+{
+  "m": [
+    {
+      "c": "Crecimiento personal y espiritual",
+      "m": "Leer la mitad de la Biblia",
+      "q": "5x / semana",
+      "b": "06:30 AM - 07:30 AM · Lun a Vie",
+      "e": "Pendiente",
+      "s": "5 capítulos / sem",
+      "n": "Avanzar en lectura sistemática del Antiguo y Nuevo Testamento",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "t": "06:30",
+      "u": "07:30"
+    },
+    {
+      "c": "Crecimiento personal y espiritual",
+      "m": "Tener una real relación con Dios",
+      "q": "Diario",
+      "b": "06:30 AM / 10:00 PM · Lunes a Domingo",
+      "e": "Pendiente",
+      "s": "Oración diaria",
+      "n": "Oración personal sincera y devocional matutino",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": "06:30",
+      "u": "07:00"
+    },
+    {
+      "c": "Crecimiento personal y espiritual",
+      "m": "Mejorar el equilibrio emocional entre actividades, gustos y bienestar",
+      "q": "Diario",
+      "b": "Todo el día · Lunes a Domingo",
+      "e": "Pendiente",
+      "s": "Autoevaluación diaria",
+      "n": "Priorizar descanso, regular emociones y evitar sobrecarga de pantallas",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Crecimiento personal y espiritual",
+      "m": "Practicar la gratitud",
+      "q": "Diario",
+      "b": "08:30 AM / 08:30 PM · Lunes a Domingo",
+      "e": "Realizada",
+      "s": "Diario (3 motivos)",
+      "n": "Anotar 3 cosas diarias de agradecimiento al comenzar y terminar el día",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": "08:30",
+      "u": "09:00"
+    },
+    {
+      "c": "Crecimiento personal y espiritual",
+      "m": "Reducir el uso de redes sociales",
+      "q": "Diario",
+      "b": "Bloques activos · Lunes a Domingo",
+      "e": "Pendiente",
+      "s": "< 1 h / día",
+      "n": "Establecer límites de tiempo en apps y evitar scroll pasivo",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Crecimiento personal y espiritual",
+      "m": "Tener espacios de reflexión personal",
+      "q": "3-4x / semana",
+      "b": "08:30 AM / 08:30 PM · Lun, Mié, Vie, Dom",
+      "e": "Realizada",
+      "s": "4 sesiones / sem",
+      "n": "Momentos de introspección, meditación y silencio sobre objetivos",
+      "d": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "t": "08:30",
+      "u": "09:00"
+    },
+    {
+      "c": "Familia y vida social",
+      "m": "Compartir más tiempo con la familia",
+      "q": "4x / semana",
+      "b": "12:00 PM / 07:30 PM · Lun, Mié, Sáb, Dom",
+      "e": "Realizada",
+      "s": "4 momentos / sem",
+      "n": "Almuerzos y cenas compartidas en la mesa conversando con la familia",
+      "d": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "t": "12:00",
+      "u": "12:30"
+    },
+    {
+      "c": "Familia y vida social",
+      "m": "Realizar actividades sencillas en familia",
+      "q": "2x / semana",
+      "b": "Fines de semana · Sábado y Domingo",
+      "e": "Realizada",
+      "s": "2 actividades / sem",
+      "n": "Juegos de mesa, paseos cortos o ver series y películas juntos",
+      "d": [
+        5,
+        6
+      ],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Familia y vida social",
+      "m": "Pasar más tiempo con amigos",
+      "q": "2x / semana",
+      "b": "03:00 PM / 07:30 PM · Viernes y Sábado",
+      "e": "Pendiente",
+      "s": "2 salidas / sem",
+      "n": "Organizar salidas presenciales, juegos o charlas con el grupo de amigos",
+      "d": [
+        4,
+        5
+      ],
+      "t": "15:00",
+      "u": "15:30"
+    },
+    {
+      "c": "Familia y vida social",
+      "m": "Fortalecer habilidades de comunicación",
+      "q": "Diario",
+      "b": "Varios bloques · Lunes a Domingo",
+      "e": "Pendiente",
+      "s": "Práctica constante",
+      "n": "Escucha activa, claridad al expresarse y tono empático en conversaciones",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Familia y vida social",
+      "m": "Tener más confianza para hablar en diferentes ámbitos",
+      "q": "3x / semana",
+      "b": "10:00 AM / 03:00 PM · Mar, Jue, Sáb",
+      "e": "Pendiente",
+      "s": "3 intervenciones / sem",
+      "n": "Participar con seguridad en clubes, tiendas presenciales y grupos",
+      "d": [
+        1,
+        3,
+        5
+      ],
+      "t": "10:00",
+      "u": "10:30"
+    },
+    {
+      "c": "Familia y vida social",
+      "m": "Invitar a la chica de interés a salir (Sofía)",
+      "q": "1x / semana",
+      "b": "05:00 PM - 08:30 PM · Sábado o Domingo",
+      "e": "Pendiente",
+      "s": "1 salida especial",
+      "n": "Plan tranquilo de café, paseo o helado para compartir tiempo a solas",
+      "d": [
+        5,
+        6
+      ],
+      "t": "17:00",
+      "u": "20:30"
+    },
+    {
+      "c": "Familia y vida social",
+      "m": "Crear nuevos vínculos sociales",
+      "q": "1-2x / semana",
+      "b": "10:00 AM - 05:00 PM · Viernes y Sábado",
+      "e": "Realizada",
+      "s": "2 contactos nuevos",
+      "n": "Interactuar y forjar amistades en torneos de ajedrez y eventos presenciales",
+      "d": [
+        4,
+        5
+      ],
+      "t": "10:00",
+      "u": "17:00"
+    },
+    {
+      "c": "Académico y profesional",
+      "m": "Aumentar el promedio académico del semestre y de la carrera",
+      "q": "Semestral",
+      "b": "Ciclo académico · Semestre académico",
+      "e": "Realizada",
+      "s": "Mantener promedio alto",
+      "n": "Cumplimiento de metas de notas y excelencia académica alcanzada",
+      "d": [],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Académico y profesional",
+      "m": "Participar en la semana de investigación o CONTI",
+      "q": "Semestral",
+      "b": "Evento universitario · Ciclo universitario",
+      "e": "Realizada",
+      "s": "1 ponencia / evento",
+      "n": "Presentación y participación destacada en eventos académicos institucionales",
+      "d": [],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Académico y profesional",
+      "m": "Desarrollar habilidades avanzadas en Java y Python",
+      "q": "3x / semana",
+      "b": "10:00 AM - 12:00 PM · Lun, Mié, Vie",
+      "e": "Pendiente",
+      "s": "3 sesiones de código",
+      "n": "Programación POO, Python, estructuras y repaso de BD/Redes",
+      "d": [
+        0,
+        2,
+        4
+      ],
+      "t": "10:00",
+      "u": "12:00"
+    },
+    {
+      "c": "Académico y profesional",
+      "m": "Realizar proyectos académicos o personales",
+      "q": "2x / semana",
+      "b": "10:00 AM - 12:00 PM · Miércoles y Viernes",
+      "e": "Pendiente",
+      "s": "1 proyecto activo",
+      "n": "Proyecto práctico integrador (ESP32 / BD / Redes) para portafolio laboral",
+      "d": [
+        2,
+        4
+      ],
+      "t": "10:00",
+      "u": "12:00"
+    },
+    {
+      "c": "Académico y profesional",
+      "m": "Iniciar experiencia laboral",
+      "q": "2x / semana",
+      "b": "08:30 AM - 09:30 AM · Martes y Jueves",
+      "e": "Pendiente",
+      "s": "2 postulaciones / sem",
+      "n": "Bloque fijo de búsqueda laboral: vacantes TI, CV/LinkedIn y postulaciones",
+      "d": [
+        1,
+        3
+      ],
+      "t": "08:30",
+      "u": "09:30"
+    },
+    {
+      "c": "Académico y profesional",
+      "m": "Aprender herramientas complementarias como control de versiones (Git)",
+      "q": "2x / semana",
+      "b": "10:00 AM - 12:00 PM · Lunes y Miércoles",
+      "e": "Pendiente",
+      "s": "Flujo Git completo",
+      "n": "Commits, branches, PRs y repositorios en GitHub para portafolio",
+      "d": [
+        0,
+        2
+      ],
+      "t": "10:00",
+      "u": "12:00"
+    },
+    {
+      "c": "Deporte y rendimiento",
+      "m": "Llegar a finales en torneos de ajedrez",
+      "q": "3x / semana",
+      "b": "Mar/Jue 10:00 AM | Sáb 10:00 AM - 1:30 PM · Mar, Jue, Sáb",
+      "e": "Pendiente",
+      "s": "2 entrenos + 1 torneo",
+      "n": "Estudio táctico y partidas presenciales de ajedrez los sábados",
+      "d": [
+        1,
+        3,
+        5
+      ],
+      "t": "10:00",
+      "u": "13:30"
+    },
+    {
+      "c": "Deporte y rendimiento",
+      "m": "Superar la fase de grupos en tenis de mesa",
+      "q": "2x / semana",
+      "b": "05:00 PM - 07:00 PM · Martes y Jueves",
+      "e": "Pendiente",
+      "s": "2 sesiones entreno",
+      "n": "Práctica de saque, colocación, ritmo y partidos de preparación",
+      "d": [
+        1,
+        3
+      ],
+      "t": "17:00",
+      "u": "19:00"
+    },
+    {
+      "c": "Deporte y rendimiento",
+      "m": "Mejorar la disciplina y constancia en el entrenamiento",
+      "q": "Semanal",
+      "b": "Bloques deportivos · Lun a Sáb",
+      "e": "Realizada",
+      "s": "Cumplimiento 100%",
+      "n": "Respetar horarios de entrenamiento de ajedrez, tenis de mesa y natación",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Deporte y rendimiento",
+      "m": "Desarrollar habilidades estratégicas y de concentración",
+      "q": "4x / semana",
+      "b": "10:00 AM - 12:00 PM · Mar, Jue, Sáb, Dom",
+      "e": "Pendiente",
+      "s": "4 sesiones enfocadas",
+      "n": "Análisis ajedrecístico, cálculo mental y repaso de cálculo/física",
+      "d": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "t": "10:00",
+      "u": "12:00"
+    },
+    {
+      "c": "Deporte y rendimiento",
+      "m": "Mantener una buena condición física",
+      "q": "3x / semana",
+      "b": "Lun/Vie 5:00-7:00 PM | Mié 7:00-8:30 AM · Lun, Mié, Vie",
+      "e": "Pendiente",
+      "s": "3 sesiones natación",
+      "n": "Piscina en horarios autorizados (5-9 AM y 4-8 PM) y cardio",
+      "d": [
+        0,
+        2,
+        4
+      ],
+      "t": "17:00",
+      "u": "19:00"
+    },
+    {
+      "c": "Habilidades y hobbies",
+      "m": "Aprender a cocinar más recetas",
+      "q": "2x / semana",
+      "b": "11:15 AM - 12:00 PM · Lunes y Miércoles",
+      "e": "Pendiente",
+      "s": "2 recetas nuevas / sem",
+      "n": "Cocinar almuerzos caseros equilibrados (Lunes y Miércoles)",
+      "d": [
+        0,
+        2
+      ],
+      "t": "11:15",
+      "u": "12:00"
+    },
+    {
+      "c": "Habilidades y hobbies",
+      "m": "Desarrollar habilidades en un instrumento musical como piano o guitarra",
+      "q": "2-3x / semana",
+      "b": "10:00 AM / 01:00 PM · Sábado y Domingo",
+      "e": "Pendiente",
+      "s": "3 prácticas / sem",
+      "n": "Práctica de acordes, digitación, ritmo y piezas musicales",
+      "d": [
+        5,
+        6
+      ],
+      "t": "10:00",
+      "u": "10:30"
+    },
+    {
+      "c": "Habilidades y hobbies",
+      "m": "Asistir a un estadio para ver un partido",
+      "q": "Ocasional",
+      "b": "Fin de semana · Sábado o Domingo",
+      "e": "Pendiente",
+      "s": "1 asistencia programada",
+      "n": "Planear boletería, coordinar con amigos o familiares para ir al estadio",
+      "d": [
+        5,
+        6
+      ],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Habilidades y hobbies",
+      "m": "Explorar nuevos intereses o pasatiempos",
+      "q": "1-2x / semana",
+      "b": "Fines de semana · Sábado y Domingo",
+      "e": "Pendiente",
+      "s": "1 nuevo hobby al mes",
+      "n": "Probar actividades creativas, formatos de lectura o talleres prácticos",
+      "d": [
+        5,
+        6
+      ],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Habilidades y hobbies",
+      "m": "Fomentar la creatividad en actividades personales",
+      "q": "3x / semana",
+      "b": "03:00 PM - 05:00 PM · Lun, Mié, Dom",
+      "e": "Pendiente",
+      "s": "3 sesiones creativas",
+      "n": "Proyectos creativos en Minecraft survival, música o diseño visual",
+      "d": [
+        0,
+        2,
+        6
+      ],
+      "t": "15:00",
+      "u": "17:00"
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Realizar proyectos que aporten al hogar",
+      "q": "2x / semana",
+      "b": "08:30 AM - 10:00 AM / tarde · Martes y Jueves",
+      "e": "Pendiente",
+      "s": "2 mejoras en casa",
+      "n": "Reparaciones menores, organización de espacios y mantenimiento del hogar",
+      "d": [
+        1,
+        3
+      ],
+      "t": "08:30",
+      "u": "10:00"
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Apoyar en tareas domésticas",
+      "q": "Diario",
+      "b": "06:30 AM / 12:00 PM / 07:30 PM · Lunes a Domingo",
+      "e": "Realizada",
+      "s": "Tareas diarias",
+      "n": "Lavado de loza continuo, lavado y doblado de ropa, aseo general de casa",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": "06:30",
+      "u": "07:00"
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Desarrollar hábitos de organización personal",
+      "q": "Diario",
+      "b": "06:30 AM - 07:30 AM · Lunes a Domingo",
+      "e": "Realizada",
+      "s": "Diario",
+      "n": "Tender cama, cuarto ordenado cada mañana y plan del día establecido",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": "06:30",
+      "u": "07:30"
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Aprender sobre finanzas personales",
+      "q": "2x / semana",
+      "b": "08:30 AM - 10:00 AM · Miércoles y Domingo",
+      "e": "Realizada",
+      "s": "Registro continuo",
+      "n": "Lectura de conceptos financieros, gestión de presupuesto y control de gastos",
+      "d": [
+        2,
+        6
+      ],
+      "t": "08:30",
+      "u": "10:00"
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Generar ahorro",
+      "q": "Semanal / Mensual",
+      "b": "Finanzas · Todo el ciclo",
+      "e": "Realizada",
+      "s": "Meta de ahorro mensual",
+      "n": "Apartar un porcentaje fijo de ahorros y evitar compras impulsivas",
+      "d": [],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Asumir mayor responsabilidad en la vida cotidiana",
+      "q": "Diario",
+      "b": "Todo el día · Lunes a Domingo",
+      "e": "Realizada",
+      "s": "Compromiso total",
+      "n": "Puntualidad en compromisos, autonomía personal y proactividad cotidiana",
+      "d": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Conocer más a la chica que me gusta (Sofía)",
+      "q": "2-3x / semana",
+      "b": "05:00 PM / 07:30 PM / noche · Mié, Sáb, Dom",
+      "e": "Pendiente",
+      "s": "Conversaciones de calidad",
+      "n": "Profundizar en sus intereses, metas, valores y compartir experiencias",
+      "d": [
+        2,
+        5,
+        6
+      ],
+      "t": "17:00",
+      "u": "17:30"
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Escucharla en cada uno de sus problemas",
+      "q": "Disponible",
+      "b": "Horarios sociales / tarde · Siempre que se requiera",
+      "e": "Pendiente",
+      "s": "Escucha empática",
+      "n": "Brindar apoyo incondicional, atención sincera y comprensión sin juzgar",
+      "d": [],
+      "t": "",
+      "u": ""
+    },
+    {
+      "c": "Responsabilidad y vida diaria",
+      "m": "Cuidar gatos de abuelita",
+      "q": "4x / semana (~cada 2 días)",
+      "b": "09:00 AM - 09:30 AM · Lun, Mié, Vie, Dom",
+      "e": "Pendiente",
+      "s": "4 visitas / sem",
+      "n": "Alimentación, agua fresca, limpieza de arenero y compañía a los gatos de la abuelita",
+      "d": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "t": "09:00",
+      "u": "09:30"
+    }
+  ],
+  "v": [
+    [
+      "06:30 AM - 07:00 AM",
+      "[Estudio] Despertar (6:30 AM) y devocional bíblico",
+      "[Estudio] Despertar (6:30 AM) y devocional bíblico",
+      "[Estudio] Despertar (6:30 AM) y devocional bíblico",
+      "[Estudio] Despertar (6:30 AM) y devocional bíblico",
+      "[Estudio] Despertar (6:30 AM) y devocional bíblico",
+      "[Estudio] Despertar (6:30 AM) y devocional bíblico",
+      "[Ocio] Despertar suave y descanso matutino"
+    ],
+    [
+      "07:00 AM - 07:30 AM",
+      "[Estudio] Lectura bíblica y meditación",
+      "[Estudio] Lectura bíblica y meditación",
+      "[Estudio] Salida a piscina y calentamiento",
+      "[Estudio] Lectura bíblica y meditación",
+      "[Estudio] Lectura bíblica y oración matutina",
+      "[Estudio] Lectura bíblica y meditación",
+      "[Estudio] Devocional matutino y lectura bíblica"
+    ],
+    [
+      "07:30 AM - 08:00 AM",
+      "[Hogar] Desayuno nutritivo",
+      "[Hogar] Desayuno nutritivo",
+      "[Estudio] Piscina / natación matutina",
+      "[Hogar] Desayuno nutritivo",
+      "[Hogar] Desayuno nutritivo",
+      "[Hogar] Desayuno nutritivo",
+      "[Hogar] Desayuno familiar con calma"
+    ],
+    [
+      "08:00 AM - 08:30 AM",
+      "[Estudio] Lectura formativa matutina y orden personal",
+      "[Estudio] Orden de habitación y aseo personal",
+      "[Estudio] Afloje de piscina, retorno y ducha",
+      "[Estudio] Orden de habitación y lectura formativa",
+      "[Estudio] Orden personal y lectura formativa",
+      "[Estudio] Orden de habitación y aseo personal",
+      "[Estudio] Reflexión espiritual y tiempo de oración"
+    ],
+    [
+      "08:30 AM - 09:00 AM",
+      "[Hogar] Lavado y cuidado de ropa",
+      "[Hogar] Búsqueda laboral TI (CV y LinkedIn)",
+      "[Hogar] Desayuno nutritivo post-natación",
+      "[Hogar] Búsqueda laboral TI (postulaciones)",
+      "[Estudio] Repaso académico: lectura de libro pendiente",
+      "[Estudio] Tareas de lectura y repaso formativo",
+      "[Estudio] Práctica de gratitud y propósitos semanales"
+    ],
+    [
+      "09:00 AM - 09:30 AM",
+      "[Hogar] Cuidar gatos de abuelita",
+      "[Estudio] Formación TI: análisis de perfiles y requisitos",
+      "[Hogar] Cuidar gatos de abuelita",
+      "[Estudio] Formación TI: investigación de empresas y tecnologías",
+      "[Hogar] Cuidar gatos de abuelita",
+      "[Estudio] Tácticas rápidas de ajedrez y calentamiento mental",
+      "[Hogar] Cuidar gatos de abuelita"
+    ],
+    [
+      "09:30 AM - 10:00 AM",
+      "[Estudio] Práctica de gratitud y reflexión de metas",
+      "[Hogar] Gestión de fechas U y llamada a papás",
+      "[Estudio] Finanzas personales y presupuesto",
+      "[Estudio] Práctica de gratitud y metas semanales",
+      "[Estudio] Práctica de gratitud y registro de metas",
+      "[Estudio] Preparación para ajedrez presencial y empaque",
+      "[Estudio] Iglesia / reflexión espiritual comunitaria"
+    ],
+    [
+      "10:00 AM - 10:30 AM",
+      "[Estudio] Repaso Programación: Java y POO",
+      "[Estudio] Ajedrez: táctica y ejercicios de cálculo",
+      "[Estudio] Proyecto ESP32: diseño y código",
+      "[Estudio] Ajedrez: estudio de aperturas",
+      "[Estudio] Bases de Datos: SQL y modelado relacional",
+      "[Estudio] Ajedrez presencial: traslado y llegada al club",
+      "[Estudio] Organización semanal y tablero de metas"
+    ],
+    [
+      "10:30 AM - 11:00 AM",
+      "[Estudio] Repaso Programación: Python y algoritmos",
+      "[Estudio] Ajedrez: análisis de posiciones tácticas",
+      "[Estudio] Proyecto ESP32: pruebas y depuración",
+      "[Estudio] Ajedrez: análisis de partidas maestras",
+      "[Estudio] Redes: protocolos y modelo TCP/IP",
+      "[Estudio] Ajedrez presencial: ronda 1 de torneo",
+      "[Estudio] Planificación académica semestre 2027-1"
+    ],
+    [
+      "11:00 AM - 11:30 AM",
+      "[Estudio] Control de versiones: flujo con Git y GitHub",
+      "[Estudio] Repaso académico: Cálculo (teoría)",
+      "[Estudio] Control de versiones: ramas en Git",
+      "[Estudio] Repaso académico: Física (conceptos)",
+      "[Estudio] Lectura formativa y tecnologías web",
+      "[Estudio] Ajedrez presencial: ronda 2 de torneo",
+      "[Estudio] Finanzas personales: registro y ahorro"
+    ],
+    [
+      "11:30 AM - 12:00 PM",
+      "[Hogar] Cocinar almuerzo casero saludable (1/2)",
+      "[Estudio] Repaso académico: Cálculo (ejercicios)",
+      "[Hogar] Cocinar almuerzo casero saludable (2/2)",
+      "[Estudio] Repaso académico: Física (ejercicios)",
+      "[Estudio] Sistematización de notas y apuntes de la semana",
+      "[Estudio] Ajedrez presencial: ronda 3 de torneo",
+      "[Estudio] Lectura formativa y libro pendiente"
+    ],
+    [
+      "12:00 PM - 12:30 PM",
+      "[Hogar] Almuerzo casero",
+      "[Hogar] Almuerzo nutritivo",
+      "[Hogar] Almuerzo casero",
+      "[Hogar] Almuerzo nutritivo",
+      "[Hogar] Almuerzo nutritivo",
+      "[Estudio] Ajedrez presencial: análisis y ronda final",
+      "[Hogar] Almuerzo familiar"
+    ],
+    [
+      "12:30 PM - 01:00 PM",
+      "[Hogar] Lavado de loza y aseo de comedor",
+      "[Hogar] Lavado de loza y aseo de comedor",
+      "[Hogar] Lavado de loza y aseo de comedor",
+      "[Hogar] Lavado de loza y aseo de comedor",
+      "[Hogar] Lavado de loza y aseo de comedor",
+      "[Estudio] Ajedrez presencial: premiación y retorno del club",
+      "[Hogar] Lavado de loza y sobremesa familiar"
+    ],
+    [
+      "01:00 PM - 01:30 PM",
+      "[Ocio] Valorant: partida competitiva 1",
+      "[Ocio] Ultra Street Fighter IV: práctica",
+      "[Ocio] Valorant: partida competitiva 1",
+      "[Ocio] Ultra Street Fighter IV: matchups",
+      "[Ocio] Valorant: partida competitiva 1",
+      "[Ocio] Descanso post-ajedrez y tiempo libre",
+      "[Estudio] Práctica musical: piano (escalas y técnica)"
+    ],
+    [
+      "01:30 PM - 02:00 PM",
+      "[Ocio] Valorant: partida competitiva 2",
+      "[Ocio] Ultra Street Fighter IV: combos",
+      "[Ocio] Valorant: partida competitiva 2",
+      "[Ocio] Ultra Street Fighter IV: combos",
+      "[Ocio] Valorant: partida competitiva 2",
+      "[Hogar] Almuerzo nutritivo de sábado",
+      "[Estudio] Práctica musical: piano (piezas y acordes)"
+    ],
+    [
+      "02:00 PM - 02:30 PM",
+      "[Ocio] Valorant: partida modo 2v2 (1/2)",
+      "[Ocio] Ultra Street Fighter IV: simulaciones",
+      "[Ocio] Valorant: partida modo 2v2 (1/2)",
+      "[Ocio] Ultra Street Fighter IV: simulaciones",
+      "[Ocio] Valorant: partida modo 2v2 (1/2)",
+      "[Hogar] Lavado de loza y orden de comedor",
+      "[Estudio] Práctica musical: guitarra (acordes)"
+    ],
+    [
+      "02:30 PM - 03:00 PM",
+      "[Ocio] Valorant: partida modo 2v2 (2/2)",
+      "[Ocio] Ultra Street Fighter IV: replays",
+      "[Ocio] Valorant: partida modo 2v2 (2/2)",
+      "[Ocio] Ultra Street Fighter IV: replays",
+      "[Ocio] Valorant: partida modo 2v2 (2/2)",
+      "[Ocio] Yu-Gi-Oh!: armado y revisión de baraja",
+      "[Estudio] Práctica musical: guitarra (canciones)"
+    ],
+    [
+      "03:00 PM - 03:30 PM",
+      "[Ocio] Manualidades: elaboración de regalos",
+      "[Ocio] Ultra Street Fighter IV: torneo",
+      "[Estudio] Repaso académico: Física y teoría",
+      "[Ocio] Ultra Street Fighter IV: torneo",
+      "[Ocio] Yu-Gi-Oh! presencial con amigos",
+      "[Ocio] Ocio presencial: partidas club con amigos",
+      "[Ocio] Actividades recreativas en familia"
+    ],
+    [
+      "03:30 PM - 04:00 PM",
+      "[Ocio] Manualidades: corte y detalles creativos",
+      "[Ocio] Ultra Street Fighter IV: práctica avanzada",
+      "[Estudio] Repaso académico: Física y ejercicios",
+      "[Ocio] Ultra Street Fighter IV: práctica avanzada",
+      "[Ocio] Yu-Gi-Oh! presencial: duelos con amigos",
+      "[Ocio] Torneo casual ajedrez / juegos de mesa",
+      "[Ocio] Juegos de mesa en familia"
+    ],
+    [
+      "04:00 PM - 04:30 PM",
+      "[Ocio] Minecraft: construcción en survival",
+      "[Ocio] Jugar Pokémon Champions",
+      "[Ocio] Minecraft: construcción en survival",
+      "[Ocio] Jugar Pokémon Champions",
+      "[Ocio] Salida recreativa con amigos",
+      "[Ocio] Tiempo social y conversación con amigos",
+      "[Ocio] Película o serie en familia"
+    ],
+    [
+      "04:30 PM - 05:00 PM",
+      "[Ocio] Minecraft: proyectos creativos",
+      "[Estudio] Descanso activo y preparación deportiva",
+      "[Ocio] Minecraft: proyectos creativos",
+      "[Estudio] Descanso activo y preparación deportiva",
+      "[Ocio] Nuevos vínculos sociales en salida",
+      "[Ocio] Caminata recreativa y tiempo con amigos",
+      "[Ocio] Merienda familiar y descanso dominical"
+    ],
+    [
+      "05:00 PM - 05:30 PM",
+      "[Estudio] Natación: calentamiento y series",
+      "[Estudio] Tenis de mesa: técnica de saque",
+      "[Ocio] Conversación y cercanía con Sofía",
+      "[Estudio] Tenis de mesa: técnica de saque",
+      "[Estudio] Natación: calentamiento y series",
+      "[Ocio] Salida especial con Sofía (café o helado)",
+      "[Ocio] Tiempo libre y descanso relajante"
+    ],
+    [
+      "05:30 PM - 06:00 PM",
+      "[Estudio] Natación: nado cardiovascular continuo",
+      "[Estudio] Tenis de mesa: peloteo y ritmo",
+      "[Ocio] Escucha activa y apoyo a Sofía",
+      "[Estudio] Tenis de mesa: peloteo y ritmo",
+      "[Estudio] Natación: nado cardiovascular continuo",
+      "[Ocio] Compartir tiempo y charla con Sofía",
+      "[Ocio] Conversación familiar y paseo corto"
+    ],
+    [
+      "06:00 PM - 06:30 PM",
+      "[Estudio] Natación: técnica y resistencia",
+      "[Estudio] Tenis de mesa: partidos de entreno",
+      "[Estudio] Repaso académico: Cálculo y apuntes",
+      "[Estudio] Tenis de mesa: partidos de entreno",
+      "[Estudio] Natación: técnica y resistencia",
+      "[Ocio] Paseo y tiempo compartido con Sofía",
+      "[Estudio] Planificación y preparación académica semanal"
+    ],
+    [
+      "06:30 PM - 07:00 PM",
+      "[Estudio] Natación: afloje final y ducha",
+      "[Estudio] Condición física: estiramientos y cardio",
+      "[Estudio] Condición física: ejercicios en casa",
+      "[Estudio] Condición física: estiramientos y cardio",
+      "[Estudio] Natación: afloje final y ducha",
+      "[Estudio] Retorno al hogar, descanso y estiramientos",
+      "[Estudio] Preparación y orden para iniciar la semana"
+    ],
+    [
+      "07:00 PM - 07:30 PM",
+      "[Estudio] Sistematización de notas y apuntes",
+      "[Estudio] Lectura formativa y repaso de apuntes",
+      "[Estudio] Lectura formativa y libro pendiente",
+      "[Estudio] Llamar a abuelito / tata y reflexión familiar",
+      "[Estudio] Repaso general y planificación personal",
+      "[Estudio] Llamar a abuelito / tata y charla familiar",
+      "[Estudio] Planificación personal y agenda de prioridades"
+    ],
+    [
+      "07:30 PM - 08:00 PM",
+      "[Hogar] Cena en familia",
+      "[Hogar] Cena en familia",
+      "[Hogar] Cena en familia",
+      "[Hogar] Cena en familia",
+      "[Hogar] Cena en familia",
+      "[Hogar] Cena especial en familia",
+      "[Hogar] Cena familiar compartida"
+    ],
+    [
+      "08:00 PM - 08:30 PM",
+      "[Hogar] Lavado de loza y aseo de cocina",
+      "[Hogar] Lavado de loza y aseo de cocina",
+      "[Hogar] Lavado de loza y aseo de cocina",
+      "[Hogar] Lavado de loza y aseo de cocina",
+      "[Hogar] Lavado de loza y aseo de cocina",
+      "[Hogar] Lavado de loza y aseo de cocina",
+      "[Hogar] Lavado de loza y orden final de cocina"
+    ],
+    [
+      "08:30 PM - 09:00 PM",
+      "[Ocio] Ocio nocturno: ver serie o videos",
+      "[Ocio] Ocio nocturno: ver serie o videos",
+      "[Ocio] Videojuegos casuales: USFIV o serie",
+      "[Ocio] Ocio creativo: Minecraft o serie",
+      "[Ocio] Tiempo social: compartir con Sofía o amigos",
+      "[Ocio] Jugar Pokémon Champions",
+      "[Ocio] Desconexión total de pantallas"
+    ],
+    [
+      "09:00 PM - 09:30 PM",
+      "[Estudio] Repaso académico: Cálculo y ejercicios",
+      "[Ocio] Partidas casuales de ocio o lectura",
+      "[Estudio] Sistematización de notas y apuntes",
+      "[Ocio] Ocio relajante: ver serie o videos",
+      "[Ocio] Música tranquila y relajación de fin de semana",
+      "[Ocio] Tiempo libre familiar o ver serie",
+      "[Ocio] Lectura suave y descanso"
+    ],
+    [
+      "09:30 PM - 10:00 PM",
+      "[Estudio] Gratitud nocturna y desconexión digital",
+      "[Estudio] Reflexión personal y balance del día",
+      "[Estudio] Reflexión nocturna y paz mental",
+      "[Estudio] Organización de pendientes y relajación",
+      "[Estudio] Desconexión gradual de pantallas y gratitud",
+      "[Estudio] Desconexión de pantallas y serenidad",
+      "[Ocio] Relajación y paz mental antes de dormir"
+    ],
+    [
+      "10:00 PM - 10:30 PM",
+      "[Estudio] Reflexión personal, higiene y acostarse",
+      "[Estudio] Desconexión de pantallas, higiene y acostarse",
+      "[Estudio] Desconexión de pantallas, higiene y acostarse",
+      "[Estudio] Desconexión de pantallas, higiene y acostarse",
+      "[Estudio] Desconexión de pantallas, higiene y acostarse",
+      "[Estudio] Desconexión de pantallas, higiene y acostarse",
+      "[Estudio] Desconexión de pantallas, higiene y acostarse"
+    ],
+    [
+      "10:30 PM - 06:30 AM",
+      "Sueño reparador (~7.5 h de descanso pleno)",
+      "Sueño reparador (~7.5 h de descanso pleno)",
+      "Sueño reparador (~7.5 h de descanso pleno)",
+      "Sueño reparador (~7.5 h de descanso pleno)",
+      "Sueño reparador (~7.5 h de descanso pleno)",
+      "Sueño reparador (~7.5 h de descanso pleno)",
+      "Sueño pleno reparador (~7.5 h de descanso pleno)"
+    ]
+  ],
+  "med": [
+    {
+      "i": 0,
+      "t": "your lie in april",
+      "e": "Viendo",
+      "k": "v",
+      "r": 20,
+      "p": "1x1",
+      "n": "me enca apero nuca pasa de moda"
+    },
+    {
+      "i": 1,
+      "t": "cortar por la linea de puntos",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 2,
+      "t": "blue-lock",
+      "e": "Sin ver",
+      "k": "v",
+      "n": "26"
+    },
+    {
+      "i": 3,
+      "t": "boku-no-hero",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 4,
+      "t": "gotoubun-no-hanayome",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 5,
+      "t": "kimi-wa-kanata-mas-alla-de-ti",
+      "e": "visto",
+      "k": "v",
+      "r": 2
+    },
+    {
+      "i": 6,
+      "t": "mobile-suit-gundam-the-witch-from-mercury",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 7,
+      "t": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
+      "e": "visto",
+      "k": "v",
+      "r": 4
+    },
+    {
+      "i": 8,
+      "t": "bungou-stray-dogs",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 9,
+      "t": "spice-and-wolf",
+      "e": "visto",
+      "k": "v",
+      "r": 5
+    },
+    {
+      "i": 10,
+      "t": "parasyte-kiseijuu-sei-no-kakuritsu",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 11,
+      "t": "sekai-saikou-no-ansatsusha",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 12,
+      "t": "deca-dence",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 13,
+      "t": "kenja-no-mago",
+      "e": "visto",
+      "k": "v",
+      "r": 3
+    },
+    {
+      "i": 14,
+      "t": "Kisetsu yuusha to ansatsu hime",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 15,
+      "t": "super-crooks",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 16,
+      "t": "tekken-bloodline",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 17,
+      "t": "summer-time-render",
+      "e": "visto",
+      "k": "v",
+      "r": 3
+    },
+    {
+      "i": 18,
+      "t": "summer-ghost",
+      "e": "visto",
+      "k": "v",
+      "r": 8,
+      "p": "es magnifico para volver "
+    },
+    {
+      "i": 19,
+      "t": "nierautomata",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 20,
+      "t": "otome-game-no-hametsu-flag-shika-nai-akuyaku-reijou-ni-tensei-shiteshimatta",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 21,
+      "t": "rokudenashi-majutsu-koushi-to-akashic-records",
+      "e": "visto",
+      "k": "v",
+      "r": 6,
+      "p": "es  muy buna pero es jodida dr ver pirata "
+    },
+    {
+      "i": 22,
+      "t": "tenki-no-ko",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 23,
+      "t": "Una Razón para Vivir",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 24,
+      "t": "jung_e",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 25,
+      "t": "el gangster",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 26,
+      "t": "Zero no Tsukaima",
+      "e": "visto",
+      "k": "v",
+      "r": 3
+    },
+    {
+      "i": 27,
+      "t": "Tu tiempo llama",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 28,
+      "t": "un-sueno",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 29,
+      "t": "La Leyenda del Zorro de 9 colas",
+      "e": "visto",
+      "k": "v",
+      "r": 5
+    },
+    {
+      "i": 30,
+      "t": "Ella era bonita",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 31,
+      "t": "De los 19 a los 20",
+      "e": "visto",
+      "k": "v",
+      "r": 2
+    },
+    {
+      "i": 32,
+      "t": "Zombiverso",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 33,
+      "t": "Hinamatsuri",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 34,
+      "t": "Jujutsu Kaisen",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 35,
+      "t": "Shiguang Dailiren",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 36,
+      "t": "Hige wo Soru. Soshite Joshikousei wo Hirou",
+      "e": "visto",
+      "k": "v",
+      "r": 3
+    },
+    {
+      "i": 37,
+      "t": "Suki na Ko ga Megane wo Wasureta",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 38,
+      "t": "Eiken: Eikenbu yori Ai wo Komete",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 39,
+      "t": "Azur Lane",
+      "e": "visto",
+      "k": "v",
+      "r": 2
+    },
+    {
+      "i": 40,
+      "t": "Lobos de guerra",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 41,
+      "t": "Summer y Tom (500 días juntos)",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 42,
+      "t": "linterna-verde-la-serie-animada",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 43,
+      "t": "(500) días con ella",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 44,
+      "t": "Kamisama Hajimemashita",
+      "e": "visto",
+      "k": "v",
+      "r": 1
+    },
+    {
+      "i": 45,
+      "t": "A Day Before Us",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 46,
+      "t": "Shikkakumon no Saikyou Kenja",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 47,
+      "t": "Charlie St. Cloud",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 48,
+      "t": "kimi-wa-houkago-insomnia",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 49,
+      "t": "Seiin High School Boys Volleyball Team",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 50,
+      "t": "nazo-no-kanojo-x",
+      "e": "visto",
+      "k": "v",
+      "r": 2
+    },
+    {
+      "i": 51,
+      "t": "her",
+      "e": "visto",
+      "k": "v",
+      "r": 5
+    },
+    {
+      "i": 52,
+      "t": "Giji Harem",
+      "e": "Viendo",
+      "k": "v",
+      "r": 8,
+      "p": "1x9"
+    },
+    {
+      "i": 53,
+      "t": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 54,
+      "t": "Yofukashi no Uta",
+      "e": "visto",
+      "k": "v",
+      "r": 5
+    },
+    {
+      "i": 55,
+      "t": "Hananoi-kun to Koi no Yamai",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 56,
+      "t": "Kaiju No. 8",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 57,
+      "t": "Kono Subarashii",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 58,
+      "t": "Dosanko Gal wa Namara Menk",
+      "e": "visto",
+      "k": "v",
+      "r": 5
+    },
+    {
+      "i": 59,
+      "t": "Solo Leveling",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 60,
+      "t": "Saikyou Tank no Meikyuu Kouryaku",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 61,
+      "t": "Dungeon Meshi",
+      "e": "visto",
+      "k": "v",
+      "r": 20,
+      "p": "1x24"
+    },
+    {
+      "i": 62,
+      "t": "Sousou no Frieren",
+      "e": "Viendo",
+      "k": "v",
+      "p": "1x10"
+    },
+    {
+      "i": 63,
+      "t": "Tejina senpa",
+      "e": "visto",
+      "k": "v",
+      "r": 3
+    },
+    {
+      "i": 64,
+      "t": "Konyaku Haki sareta Reijou wo Hirotta Ore ga Ikenai Koto wo Oshiekomu",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 65,
+      "t": "Zom 100",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 66,
+      "t": "Uchi no Kaisha no Chiisai Senpai no Hanashi",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 67,
+      "t": "Level 1 dakedo Unique Skill de Saikyou desu",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 68,
+      "t": "Watashi no Shiawase na Kekkon",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 69,
+      "t": "Yumemiru Danshi wa Genjitsushugisha",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 70,
+      "t": "Tondemo Skill de Isekai Hourou Meshi",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 71,
+      "t": "Bokutachi Wa Benkyu ga dakinai",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 72,
+      "t": "Ai no Utagoe wo Kikasete",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 73,
+      "t": "campeon de auschwitz",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 74,
+      "t": "Lars una chica real",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 75,
+      "t": "Swolemates",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 76,
+      "t": "The Last Summer",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 77,
+      "t": "The Glassworker",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 78,
+      "t": "Ferris Bueller’s Day Off",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 79,
+      "t": "Luck",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 80,
+      "t": "Re:Zero",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 81,
+      "t": "Arifureta Shokugyou de Sekai Saikyou",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 82,
+      "t": "violet and finch",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 83,
+      "t": "Al ritmo de la fe",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 84,
+      "t": "Al frente de la clase",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 85,
+      "t": "Jugada de rey",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 86,
+      "t": "Los chicos malos",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 87,
+      "t": "Más allá de los sueños",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 88,
+      "t": "Amigos intocables",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 89,
+      "t": "CONOCI A TU MADRE",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 90,
+      "t": "The Mechanic",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 91,
+      "t": "Sin reserva",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 92,
+      "t": "Adachi to Shimamura",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 93,
+      "t": "Ao no Hako",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 94,
+      "t": "30 atardecer para enamorarte",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 95,
+      "t": "Tonbo",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 96,
+      "t": "Raising hope",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 97,
+      "t": "miki 17",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 98,
+      "t": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsūjinai",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 99,
+      "t": "Kusuriya no Hitorigoto",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 100,
+      "t": "my bias gets on the last train",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 101,
+      "t": "kowloon generic romance",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 102,
+      "t": "witch watch",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 103,
+      "t": "Hazme el favor",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 104,
+      "t": "Unnamed Memory",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 105,
+      "t": "un atrevido don Juan",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 106,
+      "t": "El codigo enigma",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 107,
+      "t": "Annapolis",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 108,
+      "t": "Tetris",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 109,
+      "t": "Los miserables",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 110,
+      "t": "Un americano en París",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 111,
+      "t": "En un barrio de Nueva York",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 112,
+      "t": "Elvis",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 113,
+      "t": "Qué noche la de aquel día",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 114,
+      "t": "A propósito de Llewyn Davis",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 115,
+      "t": "Ha nacido una estrella",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 116,
+      "t": "La La Land",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 117,
+      "t": "Fantasía",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 118,
+      "t": "West Side Story",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 119,
+      "t": "Bailar en la oscuridad",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 120,
+      "t": "Cantando bajo la lluvia",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 121,
+      "t": "Compañera perfecta",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 122,
+      "t": "Mufasa: El rey león",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 123,
+      "t": "A Beautiful Mind",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 124,
+      "t": "gran torino",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 125,
+      "t": "los imperdonables",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 126,
+      "t": "El jinete pálido",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 127,
+      "t": "el bueno el mano y el feo",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 128,
+      "t": "iceman",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 129,
+      "t": "Good Will Hunting",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 130,
+      "t": "un don excepcional",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 131,
+      "t": "Hidden Figures",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 132,
+      "t": "Juego de honor",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 133,
+      "t": "Garra",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 134,
+      "t": "The Way Back",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 135,
+      "t": "The Truman Show",
+      "e": "visto",
+      "k": "v",
+      "r": 9
+    },
+    {
+      "i": 136,
+      "t": "Eternal Sunshine of the Spotless Mind",
+      "e": "visto",
+      "k": "v",
+      "r": 9
+    },
+    {
+      "i": 137,
+      "t": "Los pingüinos de papá",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 138,
+      "t": "Just Go With It",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 139,
+      "t": "50 First Dates",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 140,
+      "t": "Un Papá Genial",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 141,
+      "t": "Click (película)",
+      "e": "Sin ver",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 142,
+      "t": "La esperanza vive en mi",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 143,
+      "t": "zombieland",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 144,
+      "t": "El Sabor de lo Nuestro",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 145,
+      "t": "tik tak boom",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 146,
+      "t": "Hacksaw Ridge",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 147,
+      "t": "Matrix",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 148,
+      "t": "Matrix  2",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 149,
+      "t": "Matrix 3",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 150,
+      "t": "Nonnas",
+      "e": "visto",
+      "k": "v",
+      "r": 9
+    },
+    {
+      "i": 151,
+      "t": "Viviendo con mi ex",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 152,
+      "t": "sing",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 153,
+      "t": "sing 2",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 154,
+      "t": "kingsman",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 155,
+      "t": "kingsman 2",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 156,
+      "t": "kingsman origienal",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 157,
+      "t": "tron",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 158,
+      "t": "ton legacy",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 159,
+      "t": "Watchmen: los vigilantes",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 160,
+      "t": "Interestelar",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 161,
+      "t": "Volver al futuro",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 162,
+      "t": "Volver al futuro 2",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 163,
+      "t": "Volver al futuro 3",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 164,
+      "t": "Sherlock",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 165,
+      "t": "Sherlock libro",
+      "e": "Sin ver",
+      "k": "l"
+    },
+    {
+      "i": 166,
+      "t": "Transformers",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 167,
+      "t": "Transformers 2",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 168,
+      "t": "Transformers 3",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 169,
+      "t": "Transformers 4",
+      "e": "visto",
+      "k": "v",
+      "r": 3
+    },
+    {
+      "i": 170,
+      "t": "Bumblebee",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 171,
+      "t": "jurassic park",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 172,
+      "t": "jurassic park 2",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 173,
+      "t": "jurassic park 3",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 174,
+      "t": "Jurassic World",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 175,
+      "t": "Jurassic World 2",
+      "e": "visto",
+      "k": "v",
+      "r": 7
+    },
+    {
+      "i": 176,
+      "t": "Jurassic World 3",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 177,
+      "t": "star wars episodio 1",
+      "e": "visto",
+      "k": "v",
+      "r": 9
+    },
+    {
+      "i": 178,
+      "t": "star wars episodio 2",
+      "e": "visto",
+      "k": "v",
+      "r": 9
+    },
+    {
+      "i": 179,
+      "t": "Star Wars: La guerra de los clones 2003",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 180,
+      "t": "Star Wars: La guerra de los clones",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 181,
+      "t": "star wars episodio 3",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 182,
+      "t": "star wars episodio bad batch",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 183,
+      "t": "star wars rogue one",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 184,
+      "t": "star wars andor",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 185,
+      "t": "star wars episodio 4",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 186,
+      "t": "star wars episodio 5",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 187,
+      "t": "star wars episodio rebles",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 188,
+      "t": "star wars episodio 6",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 189,
+      "t": "pixeles",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 190,
+      "t": "MacGyver (2016)",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 191,
+      "t": "hawaii five-0",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 192,
+      "t": "Criminal Minds: Evolution",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 193,
+      "t": "Scorpion",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 194,
+      "t": "The Blacklist",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 195,
+      "t": "the mentalist",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 196,
+      "t": "avatar la leyenda de anng",
+      "e": "visto",
+      "k": "v",
+      "r": 10
+    },
+    {
+      "i": 197,
+      "t": "avatar la leyenda de korra",
+      "e": "visto",
+      "k": "v",
+      "r": 3
+    },
+    {
+      "i": 198,
+      "t": "ncis investigación criminal",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 199,
+      "t": "El Lórax",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 200,
+      "t": "The Big Bang Theory",
+      "e": "Viendo",
+      "k": "v",
+      "p": "5x3"
+    },
+    {
+      "i": 201,
+      "t": "Megas XLR",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 202,
+      "t": "Light Shop",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 203,
+      "t": "Golden Time",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 204,
+      "t": "RURI DRAGON",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 205,
+      "t": "The Story of How the Girl of My Dreams Was a Stalker",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 206,
+      "t": "amor sin fronteras",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 207,
+      "t": "full metal alquemis bloderhut",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 208,
+      "t": "La primera vez",
+      "e": "visto",
+      "k": "v",
+      "r": 5
+    },
+    {
+      "i": 209,
+      "t": "full metal alquemis 2003",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 210,
+      "t": "soy mama",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 211,
+      "t": "turno de noche",
+      "e": "Viendo",
+      "k": "v",
+      "r": 7,
+      "p": "1x4"
+    },
+    {
+      "i": 212,
+      "t": "Entourage",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 213,
+      "t": "S Line",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 214,
+      "t": "Shishunki obenkyou",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 215,
+      "t": "Kage no Jitsuryokusha ni Naritakute!",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 216,
+      "t": "Uncharted: Fuera del mapa",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 217,
+      "t": "Caso peligroso",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 218,
+      "t": "Watch Cultural Exchange with a Game Centre Girl",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 219,
+      "t": "Belleza Americana",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 220,
+      "t": "Green Book: una amistad sin fronteras",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 221,
+      "t": "Trautmann",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 222,
+      "t": "Good Bye, Dragon Life",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 223,
+      "t": "wu liao jiu wan jie",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 224,
+      "t": "Webtoon Character Na Kang Lim",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 225,
+      "t": "Rokudenashi Majutsu no Akashi Records",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 226,
+      "t": "Mushoku Tensei",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 227,
+      "t": "Otonari no Tenshi-sama",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 228,
+      "t": "Classroom of the Elite",
+      "e": "Viendo",
+      "k": "v",
+      "r": 5,
+      "p": "3x1"
+    },
+    {
+      "i": 229,
+      "t": "Gōkon ni Ittara Onna ga Inakatta Hanashi",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 230,
+      "t": "DORIDOSIM",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 231,
+      "t": "wonder-egg-priority",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 232,
+      "t": "Fragmento de Genius: Einstein",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 233,
+      "t": "Ao no Orchestra",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 234,
+      "t": "La jugada ganadora",
+      "e": "visto",
+      "k": "v",
+      "r": 9
+    },
+    {
+      "i": 235,
+      "t": "Mia Has Returned",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 236,
+      "t": "Sawaranaide Kotesashi Kun",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 237,
+      "t": "Shoshimin: How to Become Ordinary\"",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 238,
+      "t": "Oregairu",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 239,
+      "t": "kyou no asuka show",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 240,
+      "t": "Mr. Robot",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 241,
+      "t": "Magilumiere Magical Girls Inc",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 242,
+      "t": "the Good Doctor: un médico diferente",
+      "e": "Viendo",
+      "k": "v",
+      "r": 9,
+      "p": "2x15"
+    },
+    {
+      "i": 243,
+      "t": "la nobleza de las flores",
+      "e": "visto",
+      "k": "v",
+      "r": 10,
+      "p": "1x13"
+    },
+    {
+      "i": 244,
+      "t": "Just Like Heaven",
+      "e": "visto",
+      "k": "v",
+      "r": 8
+    },
+    {
+      "i": 245,
+      "t": "Silicio valley",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 246,
+      "t": "Days anime",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 247,
+      "t": "solo los valientes",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 248,
+      "t": "novia por suscripción",
+      "e": "visto",
+      "k": "v",
+      "r": 6
+    },
+    {
+      "i": 249,
+      "t": "Hasta que la plata nos separe",
+      "e": "visto",
+      "k": "v",
+      "r": 6,
+      "p": "1x40"
+    },
+    {
+      "i": 250,
+      "t": "Colin en blanco y negro",
+      "e": "visto",
+      "k": "v",
+      "r": 20
+    },
+    {
+      "i": 251,
+      "t": "Mob Psycho 100",
+      "e": "Viendo",
+      "k": "v",
+      "r": 9,
+      "p": "1x13"
+    },
+    {
+      "i": 252,
+      "t": "Happiness",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 253,
+      "t": "amor inolvidable",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 254,
+      "t": "beso dinamita",
+      "e": "visto",
+      "k": "v",
+      "r": 8,
+      "p": "1x14"
+    },
+    {
+      "i": 255,
+      "t": "Solo amigos?",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 256,
+      "t": "A VENTANA INDISCRETA",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 257,
+      "t": "Familia En Renta",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 258,
+      "t": "primer movie",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 259,
+      "t": "siete samuriai",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 260,
+      "t": "La Vida de Chuck",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 261,
+      "t": "Old School",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 262,
+      "t": "SOLO MÍO",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 263,
+      "t": "off campus",
+      "e": "Sin ver",
+      "k": "v"
+    },
+    {
+      "i": 264,
+      "t": "Ponkotsu Fuuki Iin to Skirt-take ga Futekisetsu na JK no Hanashi",
+      "e": "Sin ver",
+      "k": "v"
+    }
+  ],
+  "cr": [
+    {
+      "n": "Semana 1",
+      "f": "09/12/2026 – 14/12/2026",
+      "z": "Arranque (Mié 09/12), Diagnóstico, Cuidado de Gatos & Regalos",
+      "a": "Diagnóstico inicial Cálculo y Física; entorno desarrollo y GitHub (Meta 39, 44)",
+      "b": "Estructuración de CV TI; entrenamientos ajedrez y natación (Meta 43, 45, 49)",
+      "c": "Rutina 6:30 AM / 10:20 PM; orden del cuarto; presupuesto y ahorro; cuidar gatos de abuelita (~cada 2 días)",
+      "d": "Iniciar elaboración regalos Navidad (Papá, Mamá, Hermano, Abuelos, Tata, Mamá Sofía); terminar regalo cumple Tata (antes 17/12); llamadas familiares (Meta 27, 29, 32, 54)",
+      "st": "En Curso",
+      "s": "2026-12-09",
+      "u": "2026-12-14"
+    },
+    {
+      "n": "Semana 2",
+      "f": "15/12/2026 – 21/12/2026",
+      "z": "Bases Técnicas, Hito U (Horarios), Cumple Tata y Regalos Navidad",
+      "a": "[U 2027-1] Carga académica y horarios (16-21 dic); POO Java/Python, derivadas Cálculo y Física (Meta 39, 41)",
+      "b": "Primeras 2 postulaciones TI; natación (Lun/Vie tarde, Mié mañana); entreno ajedrez (Meta 43, 45, 49)",
+      "c": "Cuidar gatos de abuelita; cocinar almuerzo casero; lavado de ropa y loza; avance lectura Biblia (Meta 26, 50, 56)",
+      "d": "Cumpleaños Tata (17/12) y entrega de regalo; avanzar y cerrar regalos de Navidad; plan café con Sofía (Meta 32, 37, 54, 61, 62)",
+      "st": "Programada",
+      "s": "2026-12-15",
+      "u": "2026-12-21"
+    },
+    {
+      "n": "Semana 3",
+      "f": "22/12/2026 – 28/12/2026",
+      "z": "Navidad en Familia, Entrega de Regalos y Bases de Datos",
+      "a": "Repaso Bases de Datos (SQL, modelado ER); visita a biblioteca y lectura pendiente (Meta 41, 42)",
+      "b": "Seguimiento a postulaciones laborales; tenis de mesa (Mar/Jue 5-7 PM); ajedrez presencial sábado (Meta 43, 45, 46)",
+      "c": "Cuidar gatos de abuelita; empaque final de regalos antes del 24/12; proyecto del hogar; cocinar almuerzos caseros (Meta 50, 54, 55, 58)",
+      "d": "Nochebuena y Navidad: entrega de regalos a Papá, Mamá, Hermano, Abuelo, Abuela, Tata y Mamá Sofía; tiempo en familia (Meta 32, 33)",
+      "st": "Programada",
+      "s": "2026-12-22",
+      "u": "2026-12-28"
+    },
+    {
+      "n": "Semana 4",
+      "f": "29/12/2026 – 04/01/2027",
+      "z": "Cierre de Año 2026, Redes y Preparación Regalo Papá",
+      "a": "Repaso Redes de Computadores (TCP/IP, modelo OSI, direccionamiento IP y protocolos) (Meta 41, 42)",
+      "b": "Búsqueda activa y envío de 2 candidaturas TI; táctica de ajedrez; natación 3x/sem (Meta 43, 45, 49)",
+      "c": "Cuidar gatos de abuelita; preparar con anticipación regalo de cumpleaños de Papá (antes del 05/01); consolidar ahorro mensual",
+      "d": "Cena de fin de año en familia; gratitud por el año transcurrido; desconexión nocturna de pantallas (Meta 27, 29, 32)",
+      "st": "Programada",
+      "s": "2026-12-29",
+      "u": "2027-01-04"
+    },
+    {
+      "n": "Semana 5",
+      "f": "05/01/2027 – 11/01/2027",
+      "z": "Cumpleaños Papá, Portafolio TI y Preparación Regalo Sofía",
+      "a": "Proyecto práctico integrador (Prog + BD + Redes / ESP32) documentado en GitHub (Meta 41, 42, 44)",
+      "b": "Actualizar GitHub en CV y postular a nuevas empresas TI; sesiones de tenis de mesa (Meta 43, 46)",
+      "c": "Cuidar gatos de abuelita; preparar con anticipación regalo especial de Sofía (antes del 17/01); cocinar nuevas recetas",
+      "d": "Cumpleaños de Papá (05/01) y entrega de regalo; salida y diálogo enriquecedor con Sofía; escucharla (Meta 32, 34, 37, 61, 62)",
+      "st": "Programada",
+      "s": "2027-01-05",
+      "u": "2027-01-11"
+    },
+    {
+      "n": "Semana 6",
+      "f": "12/01/2027 – 18/01/2027",
+      "z": "Hitos U (Cursos y Matrícula), Cumple Sofía y Regalo Hermano",
+      "a": "[U 2027-1] Ajustes de cursos (hasta 13/01) + Inicio plazo pago matrícula (desde 12/01); repaso avanzado (Meta 39, 40, 41)",
+      "b": "Ajedrez presencial sábado (10 AM - 1:30 PM); natación constante; aplicar a semilleros o CONTI (Meta 40, 43, 45, 49)",
+      "c": "Cuidar gatos de abuelita; preparar con anticipación regalo de Hermano (antes del 21/01); aseo del hogar y disciplina",
+      "d": "Cumpleaños de Sofía (17/01): entrega de regalo especial; ocio presencial Yu-Gi-Oh! con amigos; familia (Meta 34, 37, 38, 61)",
+      "st": "Programada",
+      "s": "2027-01-12",
+      "u": "2027-01-18"
+    },
+    {
+      "n": "Semana 7",
+      "f": "19/01/2027 – 25/01/2027",
+      "z": "Hito U (Pago Matrícula), Cumple Hermano y Cierre Académico",
+      "a": "[U 2027-1] Gestión y seguimiento pago de matrícula (plazo hasta 26/01); ejercicios integradores 5 áreas (Meta 39, 41, 42)",
+      "b": "Preparación entrevistas técnicas TI; entrenamiento ajedrez y acondicionamiento físico (Meta 43, 45, 48, 49)",
+      "c": "Cuidar gatos de abuelita; terminar detalles y empaque regalo Hermano; lectura Biblia; libro pendiente; cocinar en casa",
+      "d": "Cumpleaños de Hermano (21/01) y celebración familiar; plan fin de semana con Sofía; salida amigos (Meta 32, 34, 37, 61)",
+      "st": "Programada",
+      "s": "2027-01-19",
+      "u": "2027-01-25"
+    },
+    {
+      "n": "Semana 8",
+      "f": "26/01/2027 – 01/02/2027",
+      "z": "Cierre Hito Matrícula U 2027-1, Auditoría de Metas y Despegue",
+      "a": "[U 2027-1] Fecha límite pago matrícula (26/01); portafolio y apuntes listos para semestre 2027-1 (Meta 39, 41, 42, 44)",
+      "b": "Balance de postulaciones TI y entrevistas; balance torneos de ajedrez y tenis de mesa (Meta 43, 45, 46)",
+      "c": "Auditoría integral de 38 metas del tablero (incluyendo cuidado de gatos); balance presupuesto y ahorro cumplido",
+      "d": "Agradecimiento familiar; reflexión personal y espiritual; descanso pleno antes de inicio de clases (Meta 27, 28, 29, 32)",
+      "st": "Programada",
+      "s": "2027-01-26",
+      "u": "2027-02-01"
+    }
+  ],
+  "ej": [
+    [
+      "Programación (Java/Python) & Git",
+      "3x / semana",
+      "10:00 AM - 11:15 AM",
+      "Lunes, Miércoles, Viernes",
+      "POO avanzada en Java, scripts modulares en Python, ramas y pull requests en Git",
+      "3.75 h / sem",
+      "Metas 41, 44",
+      "Portafolio en GitHub con repositorio funcional"
+    ],
+    [
+      "Repaso de Cálculo & Física",
+      "2x / semana",
+      "11:00 AM - 12:00 PM",
+      "Martes y Jueves",
+      "Cálculo diferencial e integral (derivadas, aplicaciones), mecánica clásica y leyes físicas",
+      "2.0 h / sem",
+      "Metas 39, 48",
+      "Simulacros y ejercicios tipo examen resueltos"
+    ],
+    [
+      "Bases de Datos & Redes",
+      "2x / semana",
+      "10:00 AM - 12:00 PM",
+      "Miércoles y Viernes",
+      "Modelado relacional, consultas SQL complejas, modelo TCP/IP, subredes y protocolos",
+      "3.0 h / sem",
+      "Metas 41, 42",
+      "Proyecto con base de datos y arquitectura de red"
+    ],
+    [
+      "Búsqueda Laboral en TI",
+      "2x / semana",
+      "08:30 AM - 09:30 AM",
+      "Martes y Jueves",
+      "Optimización de CV, perfil LinkedIn, búsqueda de vacantes junior y postulaciones",
+      "2.0 h / sem",
+      "Meta 43",
+      ">=10 postulaciones y proceso de entrevistas activo"
+    ],
+    [
+      "Ajedrez Presencial y Táctico",
+      "3x / semana",
+      "Mar/Jue 10-11 AM | Sáb 10:00 AM-1:30 PM",
+      "Martes, Jueves, Sábado",
+      "Entrenamiento táctico, aperturas y partidas presenciales en club o torneo sabatino",
+      "5.5 h / sem",
+      "Metas 45, 48",
+      "Clasificación o fase final en torneos de ajedrez"
+    ],
+    [
+      "Natación en Piscina (Horarios Válidos)",
+      "3x / semana",
+      "Lun/Vie 5:00-7:00 PM | Mié 7:00-8:30 AM",
+      "Lunes, Miércoles, Viernes",
+      "Estilos y resistencia aeróbica en franjas permitidas (5-9 AM y 4-8 PM)",
+      "5.5 h / sem",
+      "Meta 49",
+      "Hábito ininterrumpido de 3 sesiones semanales"
+    ],
+    [
+      "Tenis de Mesa & Condición Física",
+      "2x / semana",
+      "05:00 PM - 07:00 PM",
+      "Martes y Jueves",
+      "Lectura Biblia, devocional, cuidar gatos de abuelita (Lun/Mié/Vie/Dom), tareas domésticas, cocinar 2x/sem, tiempo con Sofía y familia",
+      "4.0 h / sem",
+      "38 Metas Cobertura",
+      "Nivel competitivo para superar fase de grupos"
+    ],
+    [
+      "Vida Personal, Hogar y Vínculos",
+      "Diario",
+      "Mañanas, mediodía, tardes y noches",
+      "Lunes a Domingo",
+      "Lectura Biblia, devocional, tareas domésticas, cocinar 2x/sem, tiempo con Sofía y familia",
+      "~25 h / sem",
+      "38 Metas Cobertura 100%",
+      "Equilibrio emocional, metas cumplidas y orden total"
+    ]
+  ],
+  "ev": [
+    {
+      "c": "Académico U 2027-1",
+      "t": "Carga académica y horarios 2027-1",
+      "f": "16/12/2026 – 21/12/2026",
+      "w": "Semana 2",
+      "p": "Universidad (Estudiantes Antiguos)",
+      "a": "Revisar asignaturas, cupos, armar horarios y validar inscripción",
+      "pr": "Alta",
+      "st": "Pendiente",
+      "d": "2026-12-16"
+    },
+    {
+      "c": "Cumpleaños",
+      "t": "Cumpleaños de Tata (Preparar antes del 17/12)",
+      "f": "17/12/2026 (Preparar: 09-16 Dic)",
+      "w": "Semanas 1 y 2",
+      "p": "Tata",
+      "a": "Elaborar regalo personalizado con anticipación en Semana 1 y entregar en su día",
+      "pr": "Alta",
+      "st": "Pendiente",
+      "d": "2026-12-17"
+    },
+    {
+      "c": "Regalos de Navidad",
+      "t": "Elaboración de Regalos Navideños Familiares",
+      "f": "09/12/2026 – 23/12/2026 (Entrega 24/12)",
+      "w": "Semanas 1, 2 y 3",
+      "p": "Papá, Mamá, Hermano, Abuelo, Abuela, Tata",
+      "a": "Diseño, compra de materiales y confección de manualidades/detalles familiares",
+      "pr": "Alta",
+      "st": "Pendiente",
+      "d": "2026-12-09"
+    },
+    {
+      "c": "Regalos de Navidad",
+      "t": "Elaboración de Regalo Navideño Especial",
+      "f": "09/12/2026 – 23/12/2026 (Entrega 24/12)",
+      "w": "Semanas 1, 2 y 3",
+      "p": "Mamá de Sofía",
+      "a": "Elaborar detalle navideño de aprecio con empaque especial antes de Nochebuena",
+      "pr": "Media",
+      "st": "Pendiente",
+      "d": "2026-12-09"
+    },
+    {
+      "c": "Cumpleaños",
+      "t": "Cumpleaños de Papá (Preparar antes del 05/01)",
+      "f": "05/01/2027 (Preparar: 29 Dic - 04 Ene)",
+      "w": "Semanas 4 y 5",
+      "p": "Papá",
+      "a": "Elaborar regalo significativo durante Semana 4 y festejar en familia el 05/01",
+      "pr": "Alta",
+      "st": "Pendiente",
+      "d": "2027-01-05"
+    },
+    {
+      "c": "Académico U 2027-1",
+      "t": "Ajustes y opciones de cursos 2027-1",
+      "f": "Hasta el 13/01/2027",
+      "w": "Semana 6",
+      "p": "Universidad (Estudiantes Antiguos)",
+      "a": "Modificar o ajustar asignaturas inscritas y verificar concordancia de créditos",
+      "pr": "Alta",
+      "st": "Pendiente",
+      "d": "2027-01-13"
+    },
+    {
+      "c": "Académico U 2027-1",
+      "t": "Inicio plazo de pago de matrícula ordinaria",
+      "f": "Desde el 12/01/2027 al 26/01/2027",
+      "w": "Semanas 6, 7 y 8",
+      "p": "Universidad / Entidad Financiera",
+      "a": "Descargar volante de pago, programar desembolso y gestionar pago ordinario",
+      "pr": "Crítica",
+      "st": "Pendiente",
+      "d": "2027-01-12"
+    },
+    {
+      "c": "Cumpleaños",
+      "t": "Cumpleaños de Sofía (Preparar antes del 17/01)",
+      "f": "17/01/2027 (Preparar: 05-16 Ene)",
+      "w": "Semanas 5 y 6",
+      "p": "Sofía",
+      "a": "Elaborar regalo creativo y especial con anticipación en Semanas 5-6 y celebrar",
+      "pr": "Crítica",
+      "st": "Pendiente",
+      "d": "2027-01-17"
+    },
+    {
+      "c": "Cumpleaños",
+      "t": "Cumpleaños de Hermano (Preparar antes del 21/01)",
+      "f": "21/01/2027 (Preparar: 12-20 Ene)",
+      "w": "Semanas 6 y 7",
+      "p": "Hermano",
+      "a": "Preparar regalo sorpresa personalizado durante Semana 6 y celebrar el 21/01",
+      "pr": "Alta",
+      "st": "Pendiente",
+      "d": "2027-01-21"
+    },
+    {
+      "c": "Académico U 2027-1",
+      "t": "Fecha límite definitiva de pago de matrícula",
+      "f": "26/01/2027 (Cierre definitivo)",
+      "w": "Semana 8",
+      "p": "Universidad (Estudiantes Antiguos)",
+      "a": "Verificar comprobante bancario, legalización y registro activo en sistema 2027-1",
+      "pr": "Crítica",
+      "st": "Pendiente",
+      "d": "2027-01-26"
+    }
+  ],
+  "saldo": 0,
+  "g": {
+    "Comida": 52000,
+    "Regalos": 0,
+    "Salud/médicos": 0,
+    "Transporte": 78000,
+    "Gastos personales": 0,
+    "Materiales": 50000,
+    "Deuda": 270000,
+    "Telefonia / Datos": 25000,
+    "Otros": 5000
+  },
+  "i": {
+    "Ahorro": 0,
+    "Diario": 270000,
+    "Bonificaciones": 0,
+    "Extra": 0
+  },
+  "tx": [],
+  "h": [
+    [
+      "4:30 AM - 5:00 AM",
+      "",
+      "De Camino",
+      "De Camino",
+      "De Camino",
+      "De Camino",
+      "",
+      ""
+    ],
+    [
+      "5:00 AM - 6:00 AM",
+      "",
+      "De Camino",
+      "De Camino",
+      "De Camino",
+      "De Camino",
+      "",
+      ""
+    ],
+    [
+      "6:00 AM - 7:00 AM",
+      "",
+      "Oración",
+      "DORMIR",
+      "Oración",
+      "DORMIR",
+      "",
+      ""
+    ],
+    [
+      "7:00 AM - 8:00 AM",
+      "",
+      "",
+      "DORMIR",
+      "",
+      "DORMIR",
+      "",
+      ""
+    ],
+    [
+      "8:00 AM - 9:00 AM",
+      "",
+      "",
+      "Física II",
+      "",
+      "Física II",
+      "",
+      ""
+    ],
+    [
+      "9:00 AM - 10:00 AM",
+      "",
+      "",
+      "Física II",
+      "",
+      "Física II",
+      "",
+      ""
+    ],
+    [
+      "10:00 AM - 11:00 AM",
+      "",
+      "Cálculo vectorial",
+      "Bases de datos",
+      "Cálculo vectorial",
+      "Bases de datos",
+      "",
+      ""
+    ],
+    [
+      "11:00 AM - 12:00 PM",
+      "",
+      "Cálculo vectorial",
+      "Bases de datos",
+      "Cálculo vectorial",
+      "Bases de datos",
+      "",
+      ""
+    ],
+    [
+      "12:00 PM - 1:00 PM",
+      "",
+      "Inglés independiente",
+      "Redes Computacionales",
+      "Inglés independiente",
+      "Redes Computacionales",
+      "",
+      ""
+    ],
+    [
+      "1:00 PM - 2:00 PM",
+      "",
+      "Inglés independiente",
+      "Redes Computacionales",
+      "Inglés independiente",
+      "Redes Computacionales",
+      "",
+      ""
+    ],
+    [
+      "2:00 PM - 3:00 PM",
+      "",
+      "Ultimeid",
+      "Tenis de Mesa",
+      "Ultimeid",
+      "Tenis de Mesa",
+      "Grupo de conexión",
+      ""
+    ],
+    [
+      "3:00 PM - 4:00 PM",
+      "",
+      "Ultimeid",
+      "",
+      "Ultimeid",
+      "",
+      "Predica",
+      ""
+    ],
+    [
+      "4:00 PM - 5:00 PM",
+      "",
+      "",
+      "",
+      "Ajedrez",
+      "",
+      "",
+      ""
+    ],
+    [
+      "5:00 PM - 6:00 PM",
+      "",
+      "Tutorías Inglés",
+      "",
+      "Ajedrez",
+      "",
+      "",
+      ""
+    ],
+    [
+      "6:00 PM - 7:00 PM",
+      "",
+      "Análisis y Diseño de Algoritmos",
+      "",
+      "Preparar tema de grupo",
+      "Análisis y Diseño de Algoritmos",
+      "",
+      ""
+    ],
+    [
+      "7:00 PM - 8:00 PM",
+      "",
+      "Análisis y Diseño de Algoritmos",
+      "",
+      "Preparar tema de grupo",
+      "Análisis y Diseño de Algoritmos",
+      "",
+      ""
+    ],
+    [
+      "8:00 PM - 9:00 PM",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "9:00 PM - 10:00 PM",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "10:00 PM - 11:00 PM",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "url": "",
+  "sh": "c"
+}

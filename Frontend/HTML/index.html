@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mi Panel</title>
+<link rel="manifest" href="../../manifest.json"><meta name="theme-color" content="#2f4bd8">
+<meta name="description" content="Organiza tu horario y cronograma. Funciona sin conexión después de instalarla.">
+<link rel="icon" href="../Pictures/icon-192.png"><link rel="apple-touch-icon" href="../Pictures/icon-192.png">
+  <link rel="stylesheet" href="../CSS/styles.css">
+</head><body>
+<header class="app-header"><div><h1>Mi Panel</h1><p>Organiza tus actividades y administra tus datos</p></div><button class="db-link" onclick="go('aju')">Sincronizar datos</button></header>
+<main id="v"></main>
+<nav><button data-t="hoy" onclick="go('hoy')"><span>☀</span>Hoy</button><button data-t="din" onclick="go('din')"><span>$</span>Dinero</button><button data-t="hor" onclick="go('hor')"><span>◷</span>Horario</button><button data-t="met" onclick="go('met')"><span>✔</span>Metas</button><button data-t="med" onclick="go('med')"><span>▶</span>Ver/Leer</button><button data-t="aju" onclick="go('aju')"><span>⚙</span>Ajustes</button></nav>
+<div id="toast"></div>
+
+  <script src="../JS/app.js" defer></script>
+</body></html>

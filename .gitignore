@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+Backend/database/*.sqlite3
+Backend/database/*.sqlite3-shm
+Backend/database/*.sqlite3-wal
+_site/
+/BD/
